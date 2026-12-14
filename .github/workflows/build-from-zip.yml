@@ -17,7 +17,7 @@ jobs:
 
       - name: Find and extract source ZIP
         run: |
-          ZIP=$(find . -maxdepth 1 -name 'WatchYouBikeTaichung-source.zip' | head -n 1)
+          ZIP=$(find . -maxdepth 1 -name 'WatchYouBikeTaichung-source*.zip' | head -n 1)
           if [ -z "$ZIP" ]; then
             echo "Source ZIP not found"
             exit 1
